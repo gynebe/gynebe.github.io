@@ -431,6 +431,11 @@
   },
   {
     "DataInicio": "2026-12-18T15:00:00.000Z",
+    "DataFim": "2026-12-18T15:30:00.000Z",
+    "IdGabinete": 2
+  },
+  {
+    "DataInicio": "2026-12-18T15:00:00.000Z",
     "DataFim": "2026-12-18T15:20:00.000Z",
     "IdGabinete": 1
   },
@@ -553,11 +558,6 @@
     "DataInicio": "2026-12-22T15:30:00.000Z",
     "DataFim": "2026-12-22T20:00:00.000Z",
     "IdGabinete": null
-  },
-  {
-    "DataInicio": "2026-12-22T15:30:00.000Z",
-    "DataFim": "2026-12-22T16:00:00.000Z",
-    "IdGabinete": 2
   },
   {
     "DataInicio": "2026-12-23T00:00:00.000Z",
@@ -3031,13 +3031,13 @@
   },
   {
     "DataInicio": "2027-05-25T15:30:00.000Z",
-    "DataFim": "2027-05-25T16:00:00.000Z",
-    "IdGabinete": 2
+    "DataFim": "2027-05-25T15:50:00.000Z",
+    "IdGabinete": 1
   },
   {
     "DataInicio": "2027-05-25T15:30:00.000Z",
-    "DataFim": "2027-05-25T15:50:00.000Z",
-    "IdGabinete": 1
+    "DataFim": "2027-05-25T16:00:00.000Z",
+    "IdGabinete": 2
   },
   {
     "DataInicio": "2027-05-25T16:00:00.000Z",
