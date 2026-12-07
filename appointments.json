@@ -1,15 +1,5 @@
 [
   {
-    "DataInicio": "2026-12-07T16:00:00.000Z",
-    "DataFim": "2026-12-07T16:20:00.000Z",
-    "IdGabinete": 4
-  },
-  {
-    "DataInicio": "2026-12-07T16:20:00.000Z",
-    "DataFim": "2026-12-07T16:40:00.000Z",
-    "IdGabinete": 4
-  },
-  {
     "DataInicio": "2026-12-07T16:40:00.000Z",
     "DataFim": "2026-12-07T17:00:00.000Z",
     "IdGabinete": 4
@@ -3025,14 +3015,24 @@
     "IdGabinete": null
   },
   {
-    "DataInicio": "2027-05-25T15:30:00.000Z",
-    "DataFim": "2027-05-25T15:50:00.000Z",
-    "IdGabinete": 1
+    "DataInicio": "2027-05-24T15:00:00.000Z",
+    "DataFim": "2027-05-24T15:20:00.000Z",
+    "IdGabinete": 4
+  },
+  {
+    "DataInicio": "2027-05-24T15:20:00.000Z",
+    "DataFim": "2027-05-24T15:40:00.000Z",
+    "IdGabinete": 4
   },
   {
     "DataInicio": "2027-05-25T15:30:00.000Z",
     "DataFim": "2027-05-25T16:00:00.000Z",
     "IdGabinete": 2
+  },
+  {
+    "DataInicio": "2027-05-25T15:30:00.000Z",
+    "DataFim": "2027-05-25T15:50:00.000Z",
+    "IdGabinete": 1
   },
   {
     "DataInicio": "2027-05-25T16:00:00.000Z",
