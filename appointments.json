@@ -3115,6 +3115,11 @@
     "IdGabinete": 1
   },
   {
+    "DataInicio": "2027-06-04T15:00:00.000Z",
+    "DataFim": "2027-06-04T15:20:00.000Z",
+    "IdGabinete": 1
+  },
+  {
     "DataInicio": "2027-06-04T16:40:00.000Z",
     "DataFim": "2027-06-04T20:00:00.000Z",
     "IdGabinete": null
