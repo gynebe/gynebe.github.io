@@ -1,10 +1,5 @@
 [
   {
-    "DataInicio": "2026-12-14T11:00:00.000Z",
-    "DataFim": "2026-12-14T11:15:00.000Z",
-    "IdGabinete": 1
-  },
-  {
     "DataInicio": "2026-12-14T15:00:00.000Z",
     "DataFim": "2026-12-14T15:20:00.000Z",
     "IdGabinete": 4
@@ -445,8 +440,8 @@
     "IdGabinete": null
   },
   {
-    "DataInicio": "2026-12-23T09:15:00.000Z",
-    "DataFim": "2026-12-23T10:00:00.000Z",
+    "DataInicio": "2026-12-23T15:00:00.000Z",
+    "DataFim": "2026-12-23T15:45:00.000Z",
     "IdGabinete": 1
   },
   {
