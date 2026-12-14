@@ -30,11 +30,6 @@
     "IdGabinete": 1
   },
   {
-    "DataInicio": "2026-12-14T11:30:00.000Z",
-    "DataFim": "2026-12-14T11:45:00.000Z",
-    "IdGabinete": 1
-  },
-  {
     "DataInicio": "2026-12-14T15:00:00.000Z",
     "DataFim": "2026-12-14T15:20:00.000Z",
     "IdGabinete": 4
